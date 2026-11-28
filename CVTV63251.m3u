@@ -1,0 +1,967 @@
+#EXTM3U
+#EXTINF:-1 tvg-ID="TF1.fr" tvg-name="TF1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1.png" group-title="GENERALISTES",TF1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2650
+#EXTINF:-1 tvg-ID="TF1.fr" tvg-name="TF1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1.png" group-title="GENERALISTES",TF1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/91
+#EXTINF:-1 tvg-ID="TF1.fr" tvg-name="TF1 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1.png" group-title="GENERALISTES",TF1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9206
+#EXTINF:-1 tvg-ID="TF1" tvg-name="TF1 +1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/tf1-plus-1.jpg" group-title="GENERALISTES",TF1 +1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4036
+#EXTINF:-1 tvg-ID="France2.fr" tvg-name="FRANCE 2  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/2.png" group-title="GENERALISTES",FRANCE 2  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2941
+#EXTINF:-1 tvg-ID="France2.fr" tvg-name="FRANCE 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/2.png" group-title="GENERALISTES",FRANCE 2 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/116
+#EXTINF:-1 tvg-ID="France2.fr" tvg-name="FRANCE 2 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/2.png" group-title="GENERALISTES",FRANCE 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9205
+#EXTINF:-1 tvg-ID="France3.fr" tvg-name="FRANCE 3 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/3.png" group-title="GENERALISTES",FRANCE 3 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3032
+#EXTINF:-1 tvg-ID="France3.fr" tvg-name="FRANCE 3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/3.png" group-title="GENERALISTES",FRANCE 3 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/115
+#EXTINF:-1 tvg-ID="France3.fr" tvg-name="FRANCE 3 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/3.png" group-title="GENERALISTES",FRANCE 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9204
+#EXTINF:-1 tvg-ID="CanalPlus.fr" tvg-name="CANAL+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/55.png" group-title="GENERALISTES",CANAL+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2467
+#EXTINF:-1 tvg-ID="CanalPlus.fr" tvg-name="CANAL+ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/55.png" group-title="GENERALISTES",CANAL+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/82
+#EXTINF:-1 tvg-ID="CanalPlus.fr" tvg-name="CANAL+ SD" tvg-logo="http://www.thejekylls.fr/iptv/logos/55.png" group-title="GENERALISTES",CANAL+ SD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011221
+#EXTINF:-1 tvg-ID="CanalPlus.fr" tvg-name="CANAL+" tvg-logo="http://www.thejekylls.fr/iptv/logos/55.png" group-title="GENERALISTES",CANAL+
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3094
+#EXTINF:-1 tvg-ID="CanalPlus.fr" tvg-name="CANAL+ (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/55.png" group-title="GENERALISTES",CANAL+ (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9180
+#EXTINF:-1 tvg-ID="France5.fr" tvg-name="FRANCE 5 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/5.png" group-title="GENERALISTES",FRANCE 5 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2913
+#EXTINF:-1 tvg-ID="France5.fr" tvg-name="FRANCE 5 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/5.png" group-title="GENERALISTES",FRANCE 5 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/117
+#EXTINF:-1 tvg-ID="France5.fr" tvg-name="FRANCE 5 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/5.png" group-title="GENERALISTES",FRANCE 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9202
+#EXTINF:-1 tvg-ID="M6.fr" tvg-name="M6 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/6.png" group-title="GENERALISTES",M6 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1651
+#EXTINF:-1 tvg-ID="M6.fr" tvg-name="M6 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/6.png" group-title="GENERALISTES",M6 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/124
+#EXTINF:-1 tvg-ID="M6.fr" tvg-name="M6 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/6.png" group-title="GENERALISTES",M6
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9200
+#EXTINF:-1 tvg-ID="" tvg-name="M6 +1" tvg-logo="http://www.thejekylls.fr/iptv/logos/6.png" group-title="GENERALISTES",M6 +1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4455
+#EXTINF:-1 tvg-ID="Arte.fr" tvg-name="ARTE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/24.jpg" group-title="GENERALISTES",ARTE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3274
+#EXTINF:-1 tvg-ID="Arte.fr" tvg-name="ARTE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/24.jpg" group-title="GENERALISTES",ARTE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/111
+#EXTINF:-1 tvg-ID="Arte.fr" tvg-name="ARTE (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/24.jpg" group-title="GENERALISTES",ARTE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9201
+#EXTINF:-1 tvg-ID="c8.fr" tvg-name="C8 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/c8.png" group-title="GENERALISTES",C8 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3297
+#EXTINF:-1 tvg-ID="c8.fr" tvg-name="C8 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/c8.png" group-title="GENERALISTES",C8 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/126
+#EXTINF:-1 tvg-ID="c8.fr" tvg-name="C8 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/c8.png" group-title="GENERALISTES",C8
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9198
+#EXTINF:-1 tvg-ID="W9.fr" tvg-name="W9 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EqNY1J7.png" group-title="GENERALISTES",W9 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1641
+#EXTINF:-1 tvg-ID="W9.fr" tvg-name="W9 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EqNY1J7.png" group-title="GENERALISTES",W9 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/32
+#EXTINF:-1 tvg-ID="W9.fr" tvg-name="W9 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/EqNY1J7.png" group-title="GENERALISTES",W9
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9199
+#EXTINF:-1 tvg-ID="TF1SeriesFilms.fr" tvg-name="TF1 SERIES FILMS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-TF1_S%C3%A9ries_Films_logo_2018.svg.png" group-title="GENERALISTES",TF1 SERIES FILMS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4002
+#EXTINF:-1 tvg-ID="TF1SeriesFilms.fr" tvg-name="TF1 SERIES FILMS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-TF1_S%C3%A9ries_Films_logo_2018.svg.png" group-title="GENERALISTES",TF1 SERIES FILMS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4003
+#EXTINF:-1 tvg-ID="TF1SeriesFilms.fr" tvg-name="TF1 SERIES FILMS FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-TF1_S%C3%A9ries_Films_logo_2018.svg.png" group-title="GENERALISTES",TF1 SERIES FILMS FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012453
+#EXTINF:-1 tvg-ID="france.o.fr" tvg-name="FRANCE O FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/15.png" group-title="GENERALISTES",FRANCE O FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3412
+#EXTINF:-1 tvg-ID="france.o.fr" tvg-name="FRANCE O HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/mynb.png" group-title="GENERALISTES",FRANCE O HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/113
+#EXTINF:-1 tvg-ID="France4.fr" tvg-name="FRANCE 4 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/4.png" group-title="GENERALISTES",FRANCE 4 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2912
+#EXTINF:-1 tvg-ID="France4.fr" tvg-name="FRANCE 4 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/4.png" group-title="GENERALISTES",FRANCE 4 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/114
+#EXTINF:-1 tvg-ID="rmc.story.fr" tvg-name="RMC STORY  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-RMC_Story_logo_2018.svg.png" group-title="GENERALISTES",RMC STORY  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3013
+#EXTINF:-1 tvg-ID="rmc.story.fr" tvg-name="RMC STORY HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-RMC_Story_logo_2018.svg.png" group-title="GENERALISTES",RMC STORY HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2172
+#EXTINF:-1 tvg-ID="rmc.story.fr" tvg-name="RMC STORY  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-RMC_Story_logo_2018.svg.png" group-title="GENERALISTES",RMC STORY  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/7486
+#EXTINF:-1 tvg-ID="tfx.fr" tvg-name="TFX FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/320px-TFX_logo_2018.svg.png" group-title="GENERALISTES",TFX FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3095
+#EXTINF:-1 tvg-ID="tfx.fr" tvg-name="TFX HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/320px-TFX_logo_2018.svg.png" group-title="GENERALISTES",TFX HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/669
+#EXTINF:-1 tvg-ID="tfx.fr" tvg-name="TFX (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/320px-TFX_logo_2018.svg.png" group-title="GENERALISTES",TFX
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9188
+#EXTINF:-1 tvg-ID="TMC.fr" tvg-name="TMC FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/play-tmc.jpg" group-title="GENERALISTES",TMC FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3096
+#EXTINF:-1 tvg-ID="TMC.fr" tvg-name="TMC HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/play-tmc.jpg" group-title="GENERALISTES",TMC HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/670
+#EXTINF:-1 tvg-ID="TMC.fr" tvg-name="TMC (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/play-tmc.jpg" group-title="GENERALISTES",TMC
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9187
+#EXTINF:-1 tvg-ID="TMC.fr" tvg-name="TMC +1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/play-tmc.jpg" group-title="GENERALISTES",TMC +1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4037
+#EXTINF:-1 tvg-ID="CanalPlusCinema.fr" tvg-name="CANAL+ CINEMA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/10.png" group-title="CANAL+",CANAL+ CINEMA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2470
+#EXTINF:-1 tvg-ID="CanalPlusCinema.fr" tvg-name="CANAL+ CINEMA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/10.png" group-title="CANAL+",CANAL+ CINEMA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/81
+#EXTINF:-1 tvg-ID="CanalPlusCinema.fr" tvg-name="CANAL+  CINEMA" tvg-logo="http://www.thejekylls.fr/iptv/logos/10.png" group-title="CANAL+",CANAL+  CINEMA
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3014
+#EXTINF:-1 tvg-ID="CanalPlusCinema.fr" tvg-name="CANAL+ CINEMA (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/10.png" group-title="CANAL+",CANAL+ CINEMA (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9495
+#EXTINF:-1 tvg-ID="CanalPlusSeries.fr" tvg-name="CANAL+ SERIES FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/224.jpg" group-title="CANAL+",CANAL+ SERIES FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2471
+#EXTINF:-1 tvg-ID="CanalPlusSeries.fr" tvg-name="CANAL+ SERIES HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/224.jpg" group-title="CANAL+",CANAL+ SERIES HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/78
+#EXTINF:-1 tvg-ID="CanalPlusSeries.fr" tvg-name="CANAL+ SERIE" tvg-logo="http://www.thejekylls.fr/iptv/logos/224.jpg" group-title="CANAL+",CANAL+ SERIE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3015
+#EXTINF:-1 tvg-ID="CanalPlusSeries.fr" tvg-name="CANAL+ SERIES (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/224.jpg" group-title="CANAL+",CANAL+ SERIES (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9179
+#EXTINF:-1 tvg-ID="CanalPlusGrandEcran.fr" tvg-name="CANAL+ GRAND ECRAN FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Logo_Canal+_Grand_Écran_2022.svg.png" group-title="CANAL+",CANAL+ GRAND ECRAN FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665030113
+#EXTINF:-1 tvg-ID="CanalPlusBoxOffice.fr" tvg-name="CANAL+ BOX OFFICE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/C+_Box_Office.png" group-title="CANAL+",CANAL+ BOX OFFICE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665036848
+#EXTINF:-1 tvg-ID="CanalPlusDocs.fr" tvg-name="CANAL+ DOC FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/C+_Docs.png" group-title="CANAL+",CANAL+ DOC FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665029043
+#EXTINF:-1 tvg-ID="CanalPlusSport.fr" tvg-name="CANAL+  SPORT FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/7.jpg" group-title="CANAL+",CANAL+  SPORT FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2534
+#EXTINF:-1 tvg-ID="CanalPlusSport.fr" tvg-name="CANAL+  SPORT HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/7.jpg" group-title="CANAL+",CANAL+  SPORT HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/77
+#EXTINF:-1 tvg-ID="CanalPlusSport.fr" tvg-name="CANAL+  SPORT SD" tvg-logo="http://www.thejekylls.fr/iptv/logos/7.jpg" group-title="CANAL+",CANAL+  SPORT SD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011220
+#EXTINF:-1 tvg-ID="CanalPlusSport.fr" tvg-name="CANAL+  SPORT" tvg-logo="http://www.thejekylls.fr/iptv/logos/7.jpg" group-title="CANAL+",CANAL+  SPORT
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5437
+#EXTINF:-1 tvg-ID="CanalPlusSport.fr" tvg-name="CANAL+  SPORT (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/7.jpg" group-title="CANAL+",CANAL+  SPORT (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9178
+#EXTINF:-1 tvg-ID="CanalPlusSport360.fr" tvg-name="CANAL+ SPORT 360 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/chaines-Canal-Sport-360.jpg" group-title="CANAL+",CANAL+ SPORT 360 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665019285
+#EXTINF:-1 tvg-ID="CanalPlusSport360.fr" tvg-name="CANAL+ SPORT 360 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="CANAL+",CANAL+ SPORT 360 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665014600
+#EXTINF:-1 tvg-ID="CanalPlusFoot.fr" tvg-name="CANAL+ FOOT FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/chaines-Canal-Canal-Foot.jpg" group-title="CANAL+",CANAL+ FOOT FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3934
+#EXTINF:-1 tvg-ID="CanalPlusFoot.fr" tvg-name="CANAL+ FOOT HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="CANAL+",CANAL+ FOOT HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3923
+#EXTINF:-1 tvg-ID="NovelasTV.fr" tvg-name="NOVELAS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TL_Novelas_Logo.png" group-title="BOUQUET CINEMA",NOVELAS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3332
+#EXTINF:-1 tvg-ID="NovelasTV.fr" tvg-name="NOVELAS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TL_Novelas_Logo.png" group-title="BOUQUET CINEMA",NOVELAS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4502
+#EXTINF:-1 tvg-ID="PolarPlus.fr" tvg-name="POLAR + FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/POLAR_+_HD.png" group-title="BOUQUET CINEMA",POLAR + FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4531
+#EXTINF:-1 tvg-ID="PolarPlus.fr" tvg-name="POLAR + HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/POLAR_+_HD.png" group-title="BOUQUET CINEMA",POLAR + HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3126
+#EXTINF:-1 tvg-ID="CinePlusPremier.fr" tvg-name="CINE+  PREMIER" tvg-logo="http://www.thejekylls.fr/iptv/logos/CinePlusPremier-1.png" group-title="BOUQUET CINEMA",CINE+  PREMIER
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3021
+#EXTINF:-1 tvg-ID="CinePlusPremier.fr" tvg-name="CINE+  PREMIER FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CinePlusPremier-1.png" group-title="BOUQUET CINEMA",CINE+  PREMIER FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2497
+#EXTINF:-1 tvg-ID="CinePlusPremier.fr" tvg-name="CINE+  PREMIER HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CinePlusPremier-1.png" group-title="BOUQUET CINEMA",CINE+  PREMIER HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/61
+#EXTINF:-1 tvg-ID="CinePlusPremier.fr" tvg-name="CINE+ PREMIER (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/CinePlusPremier-1.png" group-title="BOUQUET CINEMA",CINE+ PREMIER (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9164
+#EXTINF:-1 tvg-ID="CinePlusFrisson.fr" tvg-name="CINE+  FRISSON FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/afcec23d92437ec0e5cc1049763bdebf604799c1.png" group-title="BOUQUET CINEMA",CINE+  FRISSON FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2498
+#EXTINF:-1 tvg-ID="CinePlusFrisson.fr" tvg-name="CINE+  FRISSON HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/afcec23d92437ec0e5cc1049763bdebf604799c1.png" group-title="BOUQUET CINEMA",CINE+  FRISSON HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/62
+#EXTINF:-1 tvg-ID="CinePlusFrisson.fr" tvg-name="CINE+  FRISSON SD" tvg-logo="http://www.thejekylls.fr/iptv/logos/afcec23d92437ec0e5cc1049763bdebf604799c1.png" group-title="BOUQUET CINEMA",CINE+  FRISSON
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011281
+#EXTINF:-1 tvg-ID="CinePlusFrisson.fr" tvg-name="CINE+ FRISSON (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/afcec23d92437ec0e5cc1049763bdebf604799c1.png" group-title="BOUQUET CINEMA",CINE+ FRISSON (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9171
+#EXTINF:-1 tvg-ID="CinePlusFamiz.fr" tvg-name="CINE+  FAMIZ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_FAMIZ_FHD.png" group-title="BOUQUET CINEMA",CINE+  FAMIZ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2499
+#EXTINF:-1 tvg-ID="CinePlusFamiz.fr" tvg-name="CINE+  FAMIZ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_FAMIZ_FHD.png" group-title="BOUQUET CINEMA",CINE+  FAMIZ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/63
+#EXTINF:-1 tvg-ID="CinePlusFamiz.fr" tvg-name="CINE+ FAMIZ (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_FAMIZ_FHD.png" group-title="BOUQUET CINEMA",CINE+ FAMIZ (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9153
+#EXTINF:-1 tvg-ID="CinePlusEmotion.fr" tvg-name="CINE+  EMOTION FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_EMOTION_FHD.png" group-title="BOUQUET CINEMA",CINE+  EMOTION FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2500
+#EXTINF:-1 tvg-ID="CinePlusEmotion.fr" tvg-name="CINE+  EMOTION HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_EMOTION_FHD.png" group-title="BOUQUET CINEMA",CINE+  EMOTION HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/64
+#EXTINF:-1 tvg-ID="CinePlusEmotion.fr" tvg-name="CINE+ EMOTION (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_EMOTION_FHD.png" group-title="BOUQUET CINEMA",CINE+ EMOTION (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9165
+#EXTINF:-1 tvg-ID="CinePlusClassic.fr" tvg-name="CINE CLASSIC FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE_CLASSIC_FHD.png" group-title="BOUQUET CINEMA",CINE CLASSIC FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2501
+#EXTINF:-1 tvg-ID="CinePlusClassic.fr" tvg-name="CINE CLASSIC HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE_CLASSIC_FHD.png" group-title="BOUQUET CINEMA",CINE CLASSIC HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/65
+#EXTINF:-1 tvg-ID="CinePlusClassic.fr" tvg-name="CINE+ CLASSIC FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE_CLASSIC_FHD.png" group-title="BOUQUET CINEMA",CINE+ CLASSIC FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012458
+#EXTINF:-1 tvg-ID="CinePlusClub.fr" tvg-name="CINE+ CLUB FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_CLUB_FHD.png" group-title="BOUQUET CINEMA",CINE+ FESTIVAL FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3171
+#EXTINF:-1 tvg-ID="CinePlusClub.fr" tvg-name="CINE+ CLUB HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CINE+_CLUB_FHD.png" group-title="BOUQUET CINEMA",CINE+ FESTIVAL HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2503
+#EXTINF:-1 tvg-ID="ocs.max.fr" tvg-name="CINE+ OCS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Cine+OCS2024.png" group-title="BOUQUET CINEMA",CINE+ OCS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3902
+#EXTINF:-1 tvg-ID="ParamountChannel.fr" tvg-name="PARAMOUNT CHANNEL FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-130px-Paramount_Channel.svg.png" group-title="BOUQUET CINEMA",PARAMOUNT CHANNEL FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3290
+#EXTINF:-1 tvg-ID="ParamountChannel.fr" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-130px-Paramount_Channel.svg.png" group-title="BOUQUET CINEMA",PARAMOUNT CHANNEL HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/911
+#EXTINF:-1 tvg-ID="ParamountChannel.fr" tvg-name="PARAMOUNT CHANNEL DECALE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-130px-Paramount_Channel.svg.png" group-title="BOUQUET CINEMA",PARAMOUNT CHANNEL DECALE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3926
+#EXTINF:-1 tvg-ID="tcm.cinema.fr" tvg-name="TCM CINEMA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/tcmcinema.jpg" group-title="BOUQUET CINEMA",TCM CINEMA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2916
+#EXTINF:-1 tvg-ID="tcm.cinema.fr" tvg-name="TCM CINEMA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/tcmcinema.jpg" group-title="BOUQUET CINEMA",TCM CINEMA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2230
+#EXTINF:-1 tvg-ID="tcm.cinema.fr" tvg-name="TCM CINEMA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/tcmcinema.jpg" group-title="BOUQUET CINEMA",TCM CINEMA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/7814
+#EXTINF:-1 tvg-ID="Action.fr" tvg-name="ACTION FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/action1.png" group-title="BOUQUET CINEMA",ACTION FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3099
+#EXTINF:-1 tvg-ID="Action.fr" tvg-name="ACTION HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/action1.png" group-title="BOUQUET CINEMA",ACTION HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/87
+#EXTINF:-1 tvg-ID="Action.fr" tvg-name="ACTION FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/action1.png" group-title="BOUQUET CINEMA",ACTION FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012463
+#EXTINF:-1 tvg-ID="WarnerTV.fr" tvg-name="WARNER TV FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Warner_HD.png" group-title="BOUQUET CINEMA",WARNER TV FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3328
+#EXTINF:-1 tvg-ID="WarnerTV.fr" tvg-name="WARNER TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Warner_HD.png" group-title="BOUQUET CINEMA",WARNER TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3880
+#EXTINF:-1 tvg-ID="LaChaineMeteo.fr" tvg-name="LA CHAINE METEO FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/la-chaine-meteo_Img1.png" group-title="BOUQUET DECOUVERTE",LA CHAINE METEO FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3327
+#EXTINF:-1 tvg-ID="LaChaineMeteo.fr" tvg-name="LA CHAINE METEO HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/la-chaine-meteo_Img1.png" group-title="BOUQUET DECOUVERTE",LA CHAINE METEO HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3410
+#EXTINF:-1 tvg-ID="Museum.fr" tvg-name="MUSEUM CHANNEL FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MUSEUM_CHANNEL.png" group-title="BOUQUET DECOUVERTE",MUSEUM CHANNEL FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3086
+#EXTINF:-1 tvg-ID="SundanceTV.fr" tvg-name="SUNDANCE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-SundanceTV.svg.png" group-title="BOUQUET DECOUVERTE",SUNDANCE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3156
+#EXTINF:-1 tvg-ID="SundanceTV.fr" tvg-name="SUNDANCE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-SundanceTV.svg.png" group-title="BOUQUET DECOUVERTE",SUNDANCE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5333
+#EXTINF:-1 tvg-ID="MyZenTV.fr" tvg-name="MYZEN TV FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/280px-My_Zen_Tv_LOGO_Couleur_vide.jpg" group-title="BOUQUET DECOUVERTE",MYZEN TV FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3342
+#EXTINF:-1 tvg-ID="viceland.f.fr" tvg-name="VICELAND  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/VICELAND.png" group-title="BOUQUET DECOUVERTE",VICELAND  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3089
+#EXTINF:-1 tvg-ID="viceland.f.fr" tvg-name="VICELAND HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/VICELAND.png" group-title="BOUQUET DECOUVERTE",VICELAND HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5330
+#EXTINF:-1 tvg-ID="CrimeDistrict.fr" tvg-name="CRIME DISTRICT FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Crime_district.jpg" group-title="BOUQUET DECOUVERTE",CRIME DISTRICT FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3300
+#EXTINF:-1 tvg-ID="CrimeDistrict.fr" tvg-name="CRIME DISTRICT HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Crime_district.jpg" group-title="BOUQUET DECOUVERTE",CRIME DISTRICT HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2985
+#EXTINF:-1 tvg-ID="DiscoveryInvestigation.fr" tvg-name="DISCOVERY INVESTIGATION FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY_INVESTIGATION.png" group-title="BOUQUET DECOUVERTE",DISCOVERY INVESTIGATION FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3329
+#EXTINF:-1 tvg-ID="DiscoveryInvestigation.fr" tvg-name="DISCOVERY INVESTIGATION HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY_INVESTIGATION.png" group-title="BOUQUET DECOUVERTE",DISCOVERY INVESTIGATION HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2971
+#EXTINF:-1 tvg-ID="DiscoveryInvestigation.fr" tvg-name="DISCOVERY INVESTIGATION (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY_INVESTIGATION.png" group-title="BOUQUET DECOUVERTE",DISCOVERY INVESTIGATION (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9146
+#EXTINF:-1 tvg-ID="DiscoveryChannel.fr" tvg-name="DISCOVERY  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY.png" group-title="BOUQUET DECOUVERTE",DISCOVERY  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2508
+#EXTINF:-1 tvg-ID="DiscoveryChannel.fr" tvg-name="DISCOVERY HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY.png" group-title="BOUQUET DECOUVERTE",DISCOVERY HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/125
+#EXTINF:-1 tvg-ID="DiscoveryChannel.fr" tvg-name="DISCOVERY" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY.png" group-title="BOUQUET DECOUVERTE",DISCOVERY
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/8852
+#EXTINF:-1 tvg-ID="DiscoveryScience.fr" tvg-name="DISCOVERY SCIENCE  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY_SCIENCE.png" group-title="BOUQUET DECOUVERTE",DISCOVERY SCIENCE  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6480
+#EXTINF:-1 tvg-ID="DiscoveryScience.fr" tvg-name="DISCOVERY SCIENCE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY_SCIENCE.png" group-title="BOUQUET DECOUVERTE",DISCOVERY SCIENCE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2435
+#EXTINF:-1 tvg-ID="DiscoveryScience.fr" tvg-name="DISCOVERY SCIENCE  HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DISCOVERY_SCIENCE.png" group-title="BOUQUET DECOUVERTE",DISCOVERY SCIENCE  HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/107
+#EXTINF:-1 tvg-ID="ScienceEtVieTV.fr" tvg-name="SCIENCES & VIE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/sc.et.vie.fr.png" group-title="BOUQUET DECOUVERTE",SCIENCES & VIE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3314
+#EXTINF:-1 tvg-ID="ScienceEtVieTV.fr" tvg-name="SCIENCE ET VIE FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/sc.et.vie.fr.png" group-title="BOUQUET DECOUVERTE",SCIENCE ET VIE FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012457
+#EXTINF:-1 tvg-ID="voyage.fr" tvg-name="VOYAGE   FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Voyage_logo_2016.png" group-title="BOUQUET DECOUVERTE",VOYAGE   FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4361
+#EXTINF:-1 tvg-ID="voyage.fr" tvg-name="VOYAGE  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Voyage_logo_2016.png" group-title="BOUQUET DECOUVERTE",VOYAGE  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/819
+#EXTINF:-1 tvg-ID="voyage.fr" tvg-name="VOYAGE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Voyage_logo_2016.png" group-title="BOUQUET DECOUVERTE",VOYAGE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2553
+#EXTINF:-1 tvg-ID="NationalGeographic.fr" tvg-name="NATIONAL GEO  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/220px-National_Geographic_Channel.svg.png" group-title="BOUQUET DECOUVERTE",NATIONAL GEO  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4360
+#EXTINF:-1 tvg-ID="NationalGeographic.fr" tvg-name="NATIONAL GEO FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/220px-National_Geographic_Channel.svg.png" group-title="BOUQUET DECOUVERTE",NATIONAL GEO FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/97
+#EXTINF:-1 tvg-ID="NationalGeographic.fr" tvg-name="NATIONAL GEO HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/220px-National_Geographic_Channel.svg.png" group-title="BOUQUET DECOUVERTE",NATIONAL GEO HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2999
+#EXTINF:-1 tvg-ID="NatGeoWild.fr" tvg-name="NATIONAL GEO WILD  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/natgeowild.png" group-title="BOUQUET DECOUVERTE",NATIONAL GEO WILD  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6723
+#EXTINF:-1 tvg-ID="NatGeoWild.fr" tvg-name="NATIONAL GEO WILD FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/natgeowild.png" group-title="BOUQUET DECOUVERTE",NATIONAL GEO WILD FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2948
+#EXTINF:-1 tvg-ID="NatGeoWild.fr" tvg-name="NATIONAL GEO WILD" tvg-logo="http://www.thejekylls.fr/iptv/logos/natgeowild.png" group-title="BOUQUET DECOUVERTE",NATIONAL GEO WILD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/96
+#EXTINF:-1 tvg-ID="Animaux.fr" tvg-name="ANIMAUX FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/ANIMAUX.png" group-title="BOUQUET DECOUVERTE",ANIMAUX FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3275
+#EXTINF:-1 tvg-ID="Animaux.fr" tvg-name="ANIMAUX HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/ANIMAUX.png" group-title="BOUQUET DECOUVERTE",ANIMAUX HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/110
+#EXTINF:-1 tvg-ID="UshuaiaTV.fr" tvg-name="USHUAIA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/ushuaia.png" group-title="BOUQUET DECOUVERTE",USHUAIA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3276
+#EXTINF:-1 tvg-ID="UshuaiaTV.fr" tvg-name="USHUAIA TV" tvg-logo="http://www.thejekylls.fr/iptv/logos/ushuaia.png" group-title="BOUQUET DECOUVERTE",USHUAIA TV
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/51
+#EXTINF:-1 tvg-ID="UshuaiaTV.fr" tvg-name="USHUAIA (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/ushuaia.png" group-title="BOUQUET DECOUVERTE",USHUAIA (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9141
+#EXTINF:-1 tvg-ID="ChasseEtPeche.fr" tvg-name="CHASSE ET PECHE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CHASSE_ET_PECHE.png" group-title="BOUQUET DECOUVERTE",CHASSE ET PECHE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3977
+#EXTINF:-1 tvg-ID="ChasseEtPeche.fr" tvg-name="CHASSE ET PECHE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CHASSE_ET_PECHE.png" group-title="BOUQUET DECOUVERTE",CHASSE ET PECHE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/68
+#EXTINF:-1 tvg-ID="ChasseEtPeche.fr" tvg-name="CHASSE ET PECHE FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/CHASSE_ET_PECHE.png" group-title="BOUQUET DECOUVERTE",CHASSE ET PECHE FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012456
+#EXTINF:-1 tvg-ID="Seasons.fr" tvg-name="SEASONS  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SEASONS.png" group-title="BOUQUET DECOUVERTE",SEASONS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6722
+#EXTINF:-1 tvg-ID="Seasons.fr" tvg-name="SEASONS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SEASONS.png" group-title="BOUQUET DECOUVERTE",SEASONS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2978
+#EXTINF:-1 tvg-ID="Seasons.fr" tvg-name="SEASONS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SEASONS.png" group-title="BOUQUET DECOUVERTE",SEASONS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2317
+#EXTINF:-1 tvg-ID="Seasons.fr" tvg-name="SEASONS (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/SEASONS.png" group-title="BOUQUET DECOUVERTE",SEASONS (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9125
+#EXTINF:-1 tvg-ID="TouteHistoire.fr" tvg-name="TOUTE L HISTOIRE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TOUTE_L_HISTOIRE.png" group-title="BOUQUET DECOUVERTE",TOUTE L HISTOIRE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4123
+#EXTINF:-1 tvg-ID="TouteHistoire.fr" tvg-name="TOUTE L HISTOIRE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TOUTE_L_HISTOIRE.png" group-title="BOUQUET DECOUVERTE",TOUTE L HISTOIRE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/958
+#EXTINF:-1 tvg-ID="Histoire.fr" tvg-name="HISTOIRE  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/362x263-histoire-26858.png" group-title="BOUQUET DECOUVERTE",HISTOIRE  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/7488
+#EXTINF:-1 tvg-ID="Histoire.fr" tvg-name="HISTOIRE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/362x263-histoire-26858.png" group-title="BOUQUET DECOUVERTE",HISTOIRE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2930
+#EXTINF:-1 tvg-ID="Histoire.fr" tvg-name="HISTOIRE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/362x263-histoire-26858.png" group-title="BOUQUET DECOUVERTE",HISTOIRE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1654
+#EXTINF:-1 tvg-ID="PlaneteAction.fr" tvg-name="PLANETE+ A&E  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/YxHSX1Wt_400x400.jpg" group-title="BOUQUET DECOUVERTE",PLANETE+ A&E  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4293
+#EXTINF:-1 tvg-ID="PlaneteAction.fr" tvg-name="PLANETE+ A&E FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/YxHSX1Wt_400x400.jpg" group-title="BOUQUET DECOUVERTE",PLANETE+ A&E FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2909
+#EXTINF:-1 tvg-ID="PlaneteAction.fr" tvg-name="PLANETE+ A&E HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/YxHSX1Wt_400x400.jpg" group-title="BOUQUET DECOUVERTE",PLANETE+ A&E HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1257
+#EXTINF:-1 tvg-ID="PLANETEJustice.fr" tvg-name="PLANETE  CI FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/150px-Planete_Plus_CI_2017.png" group-title="BOUQUET DECOUVERTE",PLANETE  CI FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2936
+#EXTINF:-1 tvg-ID="PLANETEJustice.fr" tvg-name="PLANETE  CI HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/150px-Planete_Plus_CI_2017.png" group-title="BOUQUET DECOUVERTE",PLANETE  CI HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/93
+#EXTINF:-1 tvg-ID="PLANETEJustice.fr" tvg-name="PLANETE+ CI FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/150px-Planete_Plus_CI_2017.png" group-title="BOUQUET DECOUVERTE",PLANETE+ CI FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012455
+#EXTINF:-1 tvg-ID="PlanetePlus.fr" tvg-name="PLANETE+ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/PLANETE+.png" group-title="BOUQUET DECOUVERTE",PLANETE+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2921
+#EXTINF:-1 tvg-ID="PlanetePlus.fr" tvg-name="PLANETE+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/PLANETE+.png" group-title="BOUQUET DECOUVERTE",PLANETE+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/224
+#EXTINF:-1 tvg-ID="RMCDecouverte.fr" tvg-name="RMC DECOUVERTE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_DECOUVERTE.png" group-title="BOUQUET DECOUVERTE",RMC DECOUVERTE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2979
+#EXTINF:-1 tvg-ID="RMCDecouverte.fr" tvg-name="RMC DECOUVERTE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_DECOUVERTE.png" group-title="BOUQUET DECOUVERTE",RMC DECOUVERTE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/10810
+#EXTINF:-1 tvg-ID="RMCDecouverte.fr" tvg-name="RMC DECOUVERTE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_DECOUVERTE.png" group-title="BOUQUET DECOUVERTE",RMC DECOUVERTE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/815
+#EXTINF:-1 tvg-ID="Trek.fr" tvg-name="TREK FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/trek25.png" group-title="BOUQUET DECOUVERTE",TREK FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2910
+#EXTINF:-1 tvg-ID="Trek.fr" tvg-name="TREK HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/trek25.png" group-title="BOUQUET DECOUVERTE",TREK HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2187
+#EXTINF:-1 tvg-ID="ABXploreFR.fr" tvg-name="ABXPLORE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/abxplore.fr.png" group-title="BOUQUET DECOUVERTE",ABXPLORE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665014172
+#EXTINF:-1 tvg-ID="e.fr" tvg-name="E! HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/E!.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",E! HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1900
+#EXTINF:-1 tvg-ID="NollywoodTV.fr" tvg-name="NOLLYWOOD FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-nollywoodtv.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",NOLLYWOOD FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/8079
+#EXTINF:-1 tvg-ID="NollywoodTV.fr" tvg-name="NOLLYWOOD HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-nollywoodtv.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",NOLLYWOOD HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2972
+#EXTINF:-1 tvg-ID="BET.fr" tvg-name="BET HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-BET_Logo.svg.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",BET HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2942
+#EXTINF:-1 tvg-ID="a.plus.fr" tvg-name="A+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/A+.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",A+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3087
+#EXTINF:-1 tvg-ID="a.plus.fr" tvg-name="A+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-blog.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",A+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9543
+#EXTINF:-1 tvg-ID="MCM.fr" tvg-name="MCM  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-MCM_logo.svg.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",MCM  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2914
+#EXTINF:-1 tvg-ID="MCM.fr" tvg-name="MCM FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-MCM_logo.svg.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",MCM FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4292
+#EXTINF:-1 tvg-ID="MCM.fr" tvg-name="MCM HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/640px-MCM_logo.svg.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",MCM HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2685
+#EXTINF:-1 tvg-ID="ComediePlus.fr" tvg-name="COMEDIE+  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/COMEDIE+.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",COMEDIE+  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6724
+#EXTINF:-1 tvg-ID="ComediePlus.fr" tvg-name="COMEDIE+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/COMEDIE+.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",COMEDIE+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2934
+#EXTINF:-1 tvg-ID="ComediePlus.fr" tvg-name="COMEDIE+ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/COMEDIE+.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",COMEDIE+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/118
+#EXTINF:-1 tvg-ID="Syfy.fr" tvg-name="SYFY FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SYFY.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SYFY FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2917
+#EXTINF:-1 tvg-ID="Syfy.fr" tvg-name="SYFY HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SYFY.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SYFY HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/129
+#EXTINF:-1 tvg-ID="ParisPremiere.fr" tvg-name="PARIS PREMIERE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Paris_Premier.PNG" group-title="BOUQUET SERIES & DIVERTISSEMENTS",PARIS PREMIERE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3334
+#EXTINF:-1 tvg-ID="ParisPremiere.fr" tvg-name="PARIS PREMIERE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Paris_Premier.PNG" group-title="BOUQUET SERIES & DIVERTISSEMENTS",PARIS PREMIERE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/67
+#EXTINF:-1 tvg-ID="TvBreizh.fr" tvg-name="TV BREIZH  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TV-Breizh-HD_logobig.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",TV BREIZH  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6725
+#EXTINF:-1 tvg-ID="TvBreizh.fr" tvg-name="TV BREIZH FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TV-Breizh-HD_logobig.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",TV BREIZH FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2918
+#EXTINF:-1 tvg-ID="TvBreizh.fr" tvg-name="TV BREIZH HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TV-Breizh-HD_logobig.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",TV BREIZH HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1306
+#EXTINF:-1 tvg-ID="RTL9.fr" tvg-name="RTL9 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RTL9logo.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",RTL9 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3098
+#EXTINF:-1 tvg-ID="RTL9.fr" tvg-name="RTL9 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RTL9logo.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",RTL9 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/671
+#EXTINF:-1 tvg-ID="Teva.fr" tvg-name="TEVA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/teva-simple.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",TEVA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3097
+#EXTINF:-1 tvg-ID="Teva.fr" tvg-name="TEVA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/teva-simple.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",TEVA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/92
+#EXTINF:-1 tvg-ID="serieclub.fr" tvg-name="SERIE CLUB  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SERIE_CLUB.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SERIE CLUB  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4358
+#EXTINF:-1 tvg-ID="serieclub.fr" tvg-name="SERIE CLUB FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SERIE_CLUB.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SERIE CLUB FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2919
+#EXTINF:-1 tvg-ID="serieclub.fr" tvg-name="SERIE CLUB HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/SERIE_CLUB.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SERIE CLUB HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/53
+#EXTINF:-1 tvg-ID="13eRue.fr" tvg-name="13EME RUE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/13EME_RUE.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",13EME RUE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2915
+#EXTINF:-1 tvg-ID="13eRue.fr" tvg-name="13EME RUE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/13EME_RUE.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",13EME RUE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/89
+#EXTINF:-1 tvg-ID="AB1.fr" tvg-name="AB1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-ab1.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",AB1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1160
+#EXTINF:-1 tvg-ID="AB1.fr" tvg-name="AB1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-ab1.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",AB1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2185
+#EXTINF:-1 tvg-ID="AB3.fr" tvg-name="AB3 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET SERIES & DIVERTISSEMENTS",AB3 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/7827
+#EXTINF:-1 tvg-ID="AB3.fr" tvg-name="AB3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/ab3.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",AB3 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2232
+#EXTINF:-1 tvg-ID="JOne.fr" tvg-name="J ONE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/J_ONE.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",J ONE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3335
+#EXTINF:-1 tvg-ID="JOne.fr" tvg-name="J ONE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/J_ONE.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",J ONE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2344
+#EXTINF:-1 tvg-ID="GameOne.fr" tvg-name="GAME ONE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/GAME_ONE.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",GAME ONE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3296
+#EXTINF:-1 tvg-ID="GameOne.fr" tvg-name="GAME ONE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/GAME_ONE.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",GAME ONE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2343
+#EXTINF:-1 tvg-ID="Cherie25.fr" tvg-name="CHERIE25  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/cherie25.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",CHERIE25  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4359
+#EXTINF:-1 tvg-ID="Cherie25.fr" tvg-name="CHERIE25 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/cherie25.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",CHERIE25 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3294
+#EXTINF:-1 tvg-ID="Cherie25.fr" tvg-name="CHERIE25 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/cherie25.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",CHERIE25 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/318
+#EXTINF:-1 tvg-ID="nrj12.fr" tvg-name="NRJ12 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/NRJ12.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",NRJ12 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3336
+#EXTINF:-1 tvg-ID="nrj12.fr" tvg-name="NRJ12 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/NRJ12.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",NRJ12 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/95
+#EXTINF:-1 tvg-ID="RTSUn.ch" tvg-name="RTS UN HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/310px-RTS_un_HD.svg.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",RTS UN HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2345
+#EXTINF:-1 tvg-ID="RTSDeux.ch" tvg-name="RTS  DEUX HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RTS_deux.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",RTS  DEUX HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2690
+#EXTINF:-1 tvg-ID="6ter.fr" tvg-name="6TER FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/124355.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",6TER FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3292
+#EXTINF:-1 tvg-ID="6ter.fr" tvg-name="6TER HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/124355.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",6TER HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/88
+#EXTINF:-1 tvg-ID="6ter.fr" tvg-name="6TER (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/124355.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",6TER
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9186
+#EXTINF:-1 tvg-ID="CStar.fr" tvg-name="CSTAR FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/ob_b39c5a_cstar.JPG" group-title="BOUQUET SERIES & DIVERTISSEMENTS",CSTAR FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3002
+#EXTINF:-1 tvg-ID="CStar.fr" tvg-name="CSTAR HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/ob_b39c5a_cstar.JPG" group-title="BOUQUET SERIES & DIVERTISSEMENTS",CSTAR HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/60
+#EXTINF:-1 tvg-ID="CStar.fr" tvg-name="CSTAR FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET SERIES & DIVERTISSEMENTS",CSTAR FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/10512
+#EXTINF:-1 tvg-ID="FashionTV.fr" tvg-name="FASHION FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/fashion_tv_hd.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",FASHION FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3864
+#EXTINF:-1 tvg-ID="FashionTV.fr" tvg-name="FASHION HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/fashion_tv_hd.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",FASHION HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3865
+#EXTINF:-1 tvg-ID="ES1.fr" tvg-name="ES1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/LB0Emlq.png" group-title="BOUQUET SERIES & DIVERTISSEMENTS",ES1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/7747
+#EXTINF:-1 tvg-ID="ComedyCentral.fr" tvg-name="COMEDY CENTRAL HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/cc_absolute_master_logo-copy.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",COMEDY CENTRAL HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6823
+#EXTINF:-1 tvg-ID="MTV.fr" tvg-name="MTV FRANCE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo_MTV_france.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",MTV FRANCE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9527
+#EXTINF:-1 tvg-ID="MTV.fr" tvg-name="MTV FRANCE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo_MTV_france.jpg" group-title="BOUQUET SERIES & DIVERTISSEMENTS",MTV FRANCE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9527
+#EXTINF:-1 tvg-ID="" tvg-name="SFR ACTION" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SFR ACTION
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3881
+#EXTINF:-1 tvg-ID="" tvg-name="SFR COMEDY" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SFR COMEDY
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3882
+#EXTINF:-1 tvg-ID="" tvg-name="SFR HORROR" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SFR HORROR
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3883
+#EXTINF:-1 tvg-ID="" tvg-name="SFR SCI-FI" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET SERIES & DIVERTISSEMENTS",SFR SCI-FI
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3884
+#EXTINF:-1 tvg-ID="CanalPlusKIDS.fr" tvg-name="CANAL+ KIDS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Canal+_Kids.png" group-title="BOUQUET ENFANTS",CANAL+ KIDS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665029042
+#EXTINF:-1 tvg-ID="Toonami.fr" tvg-name="TOONAMI  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TOONAMI.png" group-title="BOUQUET ENFANTS",TOONAMI  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3052
+#EXTINF:-1 tvg-ID="Toonami.fr" tvg-name="TOONAMI  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/800px-Toonami_logo.svg.png" group-title="BOUQUET ENFANTS",TOONAMI  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9506
+#EXTINF:-1 tvg-ID="Toonami.fr" tvg-name="TOONAMI  HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TOONAMI.png" group-title="BOUQUET ENFANTS",TOONAMI  HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3053
+#EXTINF:-1 tvg-ID="CartoonNetwork.fr" tvg-name="CARTOON NETWORK  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CARTOON_NETWORK.png" group-title="BOUQUET ENFANTS",CARTOON NETWORK  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6631
+#EXTINF:-1 tvg-ID="CartoonNetwork.fr" tvg-name="CARTOON NETWORK FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CARTOON_NETWORK.png" group-title="BOUQUET ENFANTS",CARTOON NETWORK FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2935
+#EXTINF:-1 tvg-ID="CartoonNetwork.fr" tvg-name="CARTOON NETWORK HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/CARTOON_NETWORK.png" group-title="BOUQUET ENFANTS",CARTOON NETWORK HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/109
+#EXTINF:-1 tvg-ID="TeleTOONplus1.fr" tvg-name="TELETOON +1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Teletoon_logo.png" group-title="BOUQUET ENFANTS",TELETOON +1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3339
+#EXTINF:-1 tvg-ID="TeleToonPlus.fr" tvg-name="TELETOON+ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Teletoon_logo.png" group-title="BOUQUET ENFANTS",TELETOON+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/914
+#EXTINF:-1 tvg-ID="" tvg-name="ZOUZOU TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/tv_connectes_sony_avec_apps_france_televisions_zouzous.jpg" group-title="BOUQUET ENFANTS",ZOUZOU TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/946
+#EXTINF:-1 tvg-ID="NickelodeonJunior.fr" tvg-name="NICKELODEON JR FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/NICKELODEON_JR.png" group-title="BOUQUET ENFANTS",NICKELODEON JR FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3414
+#EXTINF:-1 tvg-ID="NickelodeonJunior.fr" tvg-name="NICKELODEON JR HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/NICKELODEON_JR.png" group-title="BOUQUET ENFANTS",NICKELODEON JR HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2171
+#EXTINF:-1 tvg-ID="Nickelodeon.fr" tvg-name="NICKELODEON FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/300px-Nickelodeon_logo.svg.png" group-title="BOUQUET ENFANTS",NICKELODEON FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3415
+#EXTINF:-1 tvg-ID="Nickelodeon.fr" tvg-name="NICKELODEON HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/300px-Nickelodeon_logo.svg.png" group-title="BOUQUET ENFANTS",NICKELODEON HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1647
+#EXTINF:-1 tvg-ID="" tvg-name="NICKELODEON +1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/300px-Nickelodeon_logo.svg.png" group-title="BOUQUET ENFANTS",NICKELODEON +1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4454
+#EXTINF:-1 tvg-ID="Nickelodeon4Teen.fr" tvg-name="NICKELODEON 4TEEN FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/59475-nickelodeon-4teen-nouvelle-chaine-100-series.jpg" group-title="BOUQUET ENFANTS",NICKELODEON 4TEEN FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3340
+#EXTINF:-1 tvg-ID="Nickelodeon4Teen.fr" tvg-name="NICKELODEON 4TEEN HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/59475-nickelodeon-4teen-nouvelle-chaine-100-series.jpg" group-title="BOUQUET ENFANTS",NICKELODEON 4TEEN HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1648
+#EXTINF:-1 tvg-ID="DisneyPlus.fr" tvg-name="DISNEY CINEMA   FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/disney.plus.fr.png" group-title="BOUQUET ENFANTS",DISNEY+   FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6632
+#EXTINF:-1 tvg-ID="DisneyPlus.fr" tvg-name="DISNEY CINEMA  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/disney.plus.fr.png" group-title="BOUQUET ENFANTS",DISNEY+  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1229
+#EXTINF:-1 tvg-ID="DisneyPlus.fr" tvg-name="DISNEY CINEMA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/disney.plus.fr.png" group-title="BOUQUET ENFANTS",DISNEY+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2646
+#EXTINF:-1 tvg-ID="DisneyChannelPlus1.fr" tvg-name="DISNEY CHANNEL  +1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/The_new_Disney_Channel_Logo.jpg" group-title="BOUQUET ENFANTS",DISNEY CHANNEL  +1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2759
+#EXTINF:-1 tvg-ID="DisneyChannel.fr" tvg-name="DISNEY CHANNEL FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/The_new_Disney_Channel_Logo.jpg" group-title="BOUQUET ENFANTS",DISNEY CHANNEL FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3289
+#EXTINF:-1 tvg-ID="DisneyChannel.fr" tvg-name="DISNEY CHANNEL HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/The_new_Disney_Channel_Logo.jpg" group-title="BOUQUET ENFANTS",DISNEY CHANNEL HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1230
+#EXTINF:-1 tvg-ID="DisneyXD.fr" tvg-name="DISNEY XD  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/792px-Disney_XD_-_2015_%28Purple%29.svg.png" group-title="BOUQUET ENFANTS",DISNEY XD  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6633
+#EXTINF:-1 tvg-ID="DisneyXD.fr" tvg-name="DISNEY XD FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/792px-Disney_XD_-_2015_%28Purple%29.svg.png" group-title="BOUQUET ENFANTS",DISNEY XD FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2911
+#EXTINF:-1 tvg-ID="DisneyXD.fr" tvg-name="DISNEY XD HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/792px-Disney_XD_-_2015_%28Purple%29.svg.png" group-title="BOUQUET ENFANTS",DISNEY XD HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/119
+#EXTINF:-1 tvg-ID="piwi.plus.fr" tvg-name="PIWI FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/PIWI.png" group-title="BOUQUET ENFANTS",PIWI FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3284
+#EXTINF:-1 tvg-ID="piwi.plus.fr" tvg-name="PIWI HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/PIWI.png" group-title="BOUQUET ENFANTS",PIWI HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/128
+#EXTINF:-1 tvg-ID="CanalJ.fr" tvg-name="CANAL J FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Canal_J_logo_2015.png" group-title="BOUQUET ENFANTS",CANAL J FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3338
+#EXTINF:-1 tvg-ID="CanalJ.fr" tvg-name="CANAL J HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Canal_J_logo_2015.png" group-title="BOUQUET ENFANTS",CANAL J HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/652
+#EXTINF:-1 tvg-ID="Boomerang.fr" tvg-name="BOOMERANG FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Boomerang_tv_logo.png" group-title="BOUQUET ENFANTS",BOOMERANG FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3295
+#EXTINF:-1 tvg-ID="Boomerang.fr" tvg-name="BOOMERANG HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Boomerang_tv_logo.png" group-title="BOUQUET ENFANTS",BOOMERANG HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/127
+#EXTINF:-1 tvg-ID="Mangas.fr" tvg-name="MANGAS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MANGAS.png" group-title="BOUQUET ENFANTS",MANGAS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3592
+#EXTINF:-1 tvg-ID="Mangas.fr" tvg-name="MANGAS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MANGAS.png" group-title="BOUQUET ENFANTS",MANGAS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/98
+#EXTINF:-1 tvg-ID="Boing.fr" tvg-name="BOING  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BOING.png" group-title="BOUQUET ENFANTS",BOING  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6630
+#EXTINF:-1 tvg-ID="Boing.fr" tvg-name="BOING FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BOING.png" group-title="BOUQUET ENFANTS",BOING FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2931
+#EXTINF:-1 tvg-ID="Boing.fr" tvg-name="BOING HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BOING.png" group-title="BOUQUET ENFANTS",BOING HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/653
+#EXTINF:-1 tvg-ID="DisneyJunior.fr" tvg-name="DISNEY JUNIOR  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/2ql9.png" group-title="BOUQUET ENFANTS",DISNEY JUNIOR  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6629
+#EXTINF:-1 tvg-ID="DisneyJunior.fr" tvg-name="DISNEY JUNIOR FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/2ql9.png" group-title="BOUQUET ENFANTS",DISNEY JUNIOR FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2933
+#EXTINF:-1 tvg-ID="DisneyJunior.fr" tvg-name="DISNEY JUNIOR HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/2ql9.png" group-title="BOUQUET ENFANTS",DISNEY JUNIOR HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/105
+#EXTINF:-1 tvg-ID="TIJI.fr" tvg-name="TIJI  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TiJi_2012.png" group-title="BOUQUET ENFANTS",TIJI  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6721
+#EXTINF:-1 tvg-ID="TIJI.fr" tvg-name="TIJI FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TiJi_2012.png" group-title="BOUQUET ENFANTS",TIJI FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2932
+#EXTINF:-1 tvg-ID="TIJI.fr" tvg-name="TIJI HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TiJi_2012.png" group-title="BOUQUET ENFANTS",TIJI HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1208
+#EXTINF:-1 tvg-ID="Gulli.fr" tvg-name="GULLI FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/GULLI.png" group-title="BOUQUET ENFANTS",GULLI FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/56
+#EXTINF:-1 tvg-ID="Gulli.fr" tvg-name="GULLI HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/GULLI.png" group-title="BOUQUET ENFANTS",GULLI HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4263
+#EXTINF:-1 tvg-ID="Weo.fr" tvg-name="WEO HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1200px-WEO-LOGO-HD-100CM-300.png" group-title="BOUQUET ENFANTS",WEO HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/947
+#EXTINF:-1 tvg-ID="BabyTV.fr" tvg-name="BABY TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/baby.fr.png" group-title="BOUQUET ENFANTS",BABY TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665019256
+#EXTINF:-1 tvg-ID="FranceInfo.fr" tvg-name="FRANCE INFO HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Franceinfo.svg.png" group-title="BOUQUET NEWS",FRANCE INFO HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4099
+#EXTINF:-1 tvg-ID="FranceInfo.fr" tvg-name="FRANCE INFO (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Franceinfo.svg.png" group-title="BOUQUET NEWS",FRANCE INFO
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9185
+#EXTINF:-1 tvg-ID="BFMBusiness.fr" tvg-name="BFM BUSINESS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BFM-Business.jpg" group-title="BOUQUET NEWS",BFM BUSINESS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4237
+#EXTINF:-1 tvg-ID="BFMBusiness.fr" tvg-name="BFM BUSINESS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BFM-Business.jpg" group-title="BOUQUET NEWS",BFM BUSINESS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3862
+#EXTINF:-1 tvg-ID="BFMTV.fr" tvg-name="BFM FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BFM.png" group-title="BOUQUET NEWS",BFM FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/10808
+#EXTINF:-1 tvg-ID="BFMTV.fr" tvg-name="BFM TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BFM.png" group-title="BOUQUET NEWS",BFM TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/913
+#EXTINF:-1 tvg-ID="bfm.paris.fr" tvg-name="BFM PARIS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BFM_Paris_logo_2016.png" group-title="BOUQUET NEWS",BFM PARIS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/10807
+#EXTINF:-1 tvg-ID="bfm.paris.fr" tvg-name="BFM PARIS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/BFM_Paris_logo_2016.png" group-title="BOUQUET NEWS",BFM PARIS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/10806
+#EXTINF:-1 tvg-ID="CNews.fr" tvg-name="CNEWS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Canal_News_logo.svg.png" group-title="BOUQUET NEWS",CNEWS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2982
+#EXTINF:-1 tvg-ID="CNews.fr" tvg-name="CNEWS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Canal_News_logo.svg.png" group-title="BOUQUET NEWS",CNEWS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9630
+#EXTINF:-1 tvg-ID="CNews.fr" tvg-name="CNEWS FHD (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Canal_News_logo.svg.png" group-title="BOUQUET NEWS",CNEWS FHD (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012467
+#EXTINF:-1 tvg-ID="Euronews.fr" tvg-name="EURONEWS" tvg-logo="http://www.thejekylls.fr/iptv/logos/089cc04ab311265ec0405b7fd097b21e.jpg" group-title="BOUQUET NEWS",EURONEWS
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/656
+#EXTINF:-1 tvg-ID="France24.fr" tvg-name="FRANCE 24" tvg-logo="http://www.thejekylls.fr/iptv/logos/jsonld_publisher.png" group-title="BOUQUET NEWS",FRANCE 24
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/623
+#EXTINF:-1 tvg-ID="TV5Monde.fr" tvg-name="TV5 MONDE" tvg-logo="http://www.thejekylls.fr/iptv/logos/TV5MONDE.jpg" group-title="BOUQUET NEWS",TV5 MONDE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1899
+#EXTINF:-1 tvg-ID="I24news.fr" tvg-name="I24 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/i_24_news_il.png" group-title="BOUQUET NEWS",I24 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4095
+#EXTINF:-1 tvg-ID="I24news.fr" tvg-name="I24 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/i_24_news_il.png" group-title="BOUQUET NEWS",I24 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4097
+#EXTINF:-1 tvg-ID="LCI.fr" tvg-name="LCI FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/lci-bfmtv-itele-2763475-jpg_2396463_660x281.JPG" group-title="BOUQUET NEWS",LCI FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4098
+#EXTINF:-1 tvg-ID="LCI.fr" tvg-name="LCI HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/lci-bfmtv-itele-2763475-jpg_2396463_660x281.JPG" group-title="BOUQUET NEWS",LCI HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4096
+#EXTINF:-1 tvg-ID="LCP100.fr" tvg-name="LCP FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/" group-title="BOUQUET NEWS",LCP FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011256
+#EXTINF:-1 tvg-ID="Melody.fr" tvg-name="MELODY TV" tvg-logo="http://www.thejekylls.fr/iptv/logos/MELODY_TV.png" group-title="BOUQUET MUSIQUE",MELODY TV
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3569
+#EXTINF:-1 tvg-ID="RFMTV.fr" tvg-name="RFM  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rfm-tv-television-en-ligne.png" group-title="BOUQUET MUSIQUE",RFM  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2922
+#EXTINF:-1 tvg-ID="TraceAfrica.fr" tvg-name="TRACE AFRICA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TRACE_AFRICA.png" group-title="BOUQUET MUSIQUE",TRACE AFRICA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3299
+#EXTINF:-1 tvg-ID="TraceTropical.fr" tvg-name="TRACE TROPICAL HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/TRACE_TROPICAL.png" group-title="BOUQUET MUSIQUE",TRACE TROPICAL HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3298
+#EXTINF:-1 tvg-ID="StingrayDjazz.fr" tvg-name="DJAZZ TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/DjazzTV_Logo.jpg" group-title="BOUQUET MUSIQUE",DJAZZ TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3028
+#EXTINF:-1 tvg-ID="StingrayDjazz.fr" tvg-name="DJAZZ TV FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/djazztv.png" group-title="BOUQUET MUSIQUE",DJAZZ TV FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665021097
+#EXTINF:-1 tvg-ID="StingrayClassica.fr" tvg-name="STINGRAY CLASSICA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Brava-TV-logo-400px.jpg" group-title="BOUQUET MUSIQUE",STINGRAY CLASSICA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2653
+#EXTINF:-1 tvg-ID="StingrayClassica.fr" tvg-name="STINGRAY CLASSICA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Brava-TV-logo-400px.jpg" group-title="BOUQUET MUSIQUE",STINGRAY CLASSICA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3030
+#EXTINF:-1 tvg-ID="" tvg-name="BRAVA FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Brava-TV-logo-400px.jpg" group-title="BOUQUET MUSIQUE",BRAVA FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3030
+#EXTINF:-1 tvg-ID="" tvg-name="BRAVA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Brava-TV-logo-400px.jpg" group-title="BOUQUET MUSIQUE",BRAVA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2653
+#EXTINF:-1 tvg-ID="MezzoLive.fr" tvg-name="MEZZO LIVE  HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MEZZO_LIVE.png" group-title="BOUQUET MUSIQUE",MEZZO LIVE  HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2969
+#EXTINF:-1 tvg-ID="MezzoLive.fr" tvg-name="MEZZO LIVE  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MEZZO_LIVE.png" group-title="BOUQUET MUSIQUE",MEZZO LIVE  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2684
+#EXTINF:-1 tvg-ID="VH1.fr" tvg-name="VH1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/VH1+logo+2003.png" group-title="BOUQUET MUSIQUE",VH1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2943
+#EXTINF:-1 tvg-ID="RFMTV.fr" tvg-name="RFM  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rfm-tv-television-en-ligne.png" group-title="BOUQUET MUSIQUE",RFM  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2922
+#EXTINF:-1 tvg-ID="MCMTop.fr" tvg-name="MCM TOP FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/663px-MCM_Top_Logo.svg.png" group-title="BOUQUET MUSIQUE",MCM TOP FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4291
+#EXTINF:-1 tvg-ID="MCMTop.fr" tvg-name="MCM TOP  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/663px-MCM_Top_Logo.svg.png" group-title="BOUQUET MUSIQUE",MCM TOP  FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2920
+#EXTINF:-1 tvg-ID="MCMTop.fr" tvg-name="MCM TOP HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/663px-MCM_Top_Logo.svg.png" group-title="BOUQUET MUSIQUE",MCM TOP HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2466
+#EXTINF:-1 tvg-ID="TraceUrban.fr" tvg-name="TRACE URBAN FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Trace_Urban_logo_2010.svg.png" group-title="BOUQUET MUSIQUE",TRACE URBAN FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3287
+#EXTINF:-1 tvg-ID="TraceUrban.fr" tvg-name="TRACE URBAN HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Trace_Urban_logo_2010.svg.png" group-title="BOUQUET MUSIQUE",TRACE URBAN HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/37
+#EXTINF:-1 tvg-ID="TraceGospel.af" tvg-name="TRACE GOSPEL" tvg-logo="http://www.thejekylls.fr/iptv/logos/tracegospel.png" group-title="BOUQUET MUSIQUE",TRACE GOSPEL
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9968
+#EXTINF:-1 tvg-ID="TraceTropical.fr" tvg-name="TRACE TROPICAL" tvg-logo="http://www.thejekylls.fr/iptv/logos/1200px-Trace_Tropical.svg.png" group-title="BOUQUET MUSIQUE",TRACE TROPICAL
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9969
+#EXTINF:-1 tvg-ID="TraceAfrica.fr" tvg-name="TRACE AFRICA" tvg-logo="http://www.thejekylls.fr/iptv/logos/traceafrica.png" group-title="BOUQUET MUSIQUE",TRACE AFRICA
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9970
+#EXTINF:-1 tvg-ID="TraceLatina.fr" tvg-name="TRACE NAIJA" tvg-logo="http://www.thejekylls.fr/iptv/logos/tracegospel.png" group-title="BOUQUET MUSIQUE",TRACE NAIJA
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9971
+#EXTINF:-1 tvg-ID="M6Music.fr" tvg-name="M6 MUSIC HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/M6_MUSIC.png" group-title="BOUQUET MUSIQUE",M6 MUSIC HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/38
+#EXTINF:-1 tvg-ID="NRJHits.fr" tvg-name="NRJ HITS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/20090111145355%21Logo_NRJ_Hits.jpg" group-title="BOUQUET MUSIQUE",NRJ HITS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2400
+#EXTINF:-1 tvg-ID="virgin.fr" tvg-name="VIRGIN HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/virginradio.png" group-title="BOUQUET MUSIQUE",VIRGIN HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/33
+#EXTINF:-1 tvg-ID="MTV.fr" tvg-name="MTV FRANCE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MTV FRANCE HD.png" group-title="BOUQUET MUSIQUE",MTV FRANCE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2398
+#EXTINF:-1 tvg-ID="mtv.live.fr" tvg-name="MTV LIVE" tvg-logo="http://www.thejekylls.fr/iptv/logos/1cfd9a34830307.Y3JvcCwxNjQ5LDEyODksMCww.png" group-title="BOUQUET MUSIQUE",MTV LIVE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3411
+#EXTINF:-1 tvg-ID="mtv.music.fr" tvg-name="MTV MUSIC" tvg-logo="http://www.thejekylls.fr/iptv/logos/MTV_MUSIC.png" group-title="BOUQUET MUSIQUE",MTV MUSIC
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1592
+#EXTINF:-1 tvg-ID="MTVHits.fr" tvg-name="MTV HITS" tvg-logo="http://www.thejekylls.fr/iptv/logos/MTV_HITS.png" group-title="BOUQUET MUSIQUE",MTV HITS
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2397
+#EXTINF:-1 tvg-ID="mtv.base.fr" tvg-name="MTV BASE" tvg-logo="http://www.thejekylls.fr/iptv/logos/MTV_Base.png" group-title="BOUQUET MUSIQUE",MTV BASE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2201
+#EXTINF:-1 tvg-ID="MTVRocks.fr" tvg-name="MTV ROCK" tvg-logo="http://www.thejekylls.fr/iptv/logos/MTV_ROCK.png" group-title="BOUQUET MUSIQUE",MTV ROCK
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3272
+#EXTINF:-1 tvg-ID="MTVDance.fr" tvg-name="MTV DANCE" tvg-logo="http://www.thejekylls.fr/iptv/logos/MTV_DANCE.png" group-title="BOUQUET MUSIQUE",MTV DANCE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2771
+#EXTINF:-1 tvg-ID="mtv.classic.fr" tvg-name="MTV CLASSIC" tvg-logo="http://www.thejekylls.fr/iptv/logos/220px-MTV_Classic_2013_logo.svg.png" group-title="BOUQUET MUSIQUE",MTV CLASSIC
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9670
+#EXTINF:-1 tvg-ID="OlympiaTV.fr" tvg-name="OLYMPIA HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/olympia_hd.jpg" group-title="BOUQUET MUSIQUE",OLYMPIA HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265013592
+#EXTINF:-1 tvg-ID="StingrayiConcerts.fr" tvg-name="iCONCERTS" tvg-logo="http://www.thejekylls.fr/iptv/logos/I_concerts_logo.png" group-title="BOUQUET MUSIQUE",iCONCERTS
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265012808
+#EXTINF:-1 tvg-ID="RMCSportAccess1.fr" tvg-name="RMC SPORT 1 HD ACCESS" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_SPORT_access1.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1 ACCESS
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6726
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1  FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/8863
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2944
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3616
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2318
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1 HD  720p" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6514
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1 SD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011217
+#EXTINF:-1 tvg-ID="RMCSport1.fr" tvg-name="RMC SPORT 1 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_1_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9169
+#EXTINF:-1 tvg-ID="RMCSportAccess2.fr" tvg-name="RMC SPORT 2 HD ACCESS" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_SPORT_access2.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2 ACCESS
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6727
+#EXTINF:-1 tvg-ID="RMCSport2.fr" tvg-name="RMC SPORT 2 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_2_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3012
+#EXTINF:-1 tvg-ID="RMCSport2.fr" tvg-name="RMC SPORT 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_2_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2256
+#EXTINF:-1 tvg-ID="RMCSport2.fr" tvg-name="RMC SPORT 2" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_2_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3617
+#EXTINF:-1 tvg-ID="RMCSport2.fr" tvg-name="RMC SPORT 2 HD  720p" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_2_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6515
+#EXTINF:-1 tvg-ID="RMCSport2.fr" tvg-name="RMC SPORT 2 SD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_2_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011218
+#EXTINF:-1 tvg-ID="RMCSport2.fr" tvg-name="RMC SPORT 2 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_2_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9168
+#EXTINF:-1 tvg-ID="RMCSportAccess3.fr" tvg-name="RMC SPORT 3 HD ACCESS" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_SPORT_access3.png" group-title="BOUQUET RMC SPORT",RMC SPORT 3 ACCESS
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6728
+#EXTINF:-1 tvg-ID="RMCSport3.fr" tvg-name="RMC SPORT 3 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_3_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2319
+#EXTINF:-1 tvg-ID="RMCSport3.fr" tvg-name="RMC SPORT 3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_3_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3426
+#EXTINF:-1 tvg-ID="RMCSport3.fr" tvg-name="RMC SPORT 3 HD  720p" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_3_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6516
+#EXTINF:-1 tvg-ID="RMCSport3.fr" tvg-name="RMC SPORT 3 SD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_3_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/265011219
+#EXTINF:-1 tvg-ID="RMCSport3.fr" tvg-name="RMC SPORT 3 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_3_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9145
+#EXTINF:-1 tvg-ID="RMCSport4.fr" tvg-name="RMC SPORT 4 HD  720p" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_4_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6517
+#EXTINF:-1 tvg-ID="RMCSport4.fr" tvg-name="RMC SPORT 4 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_4_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4456
+#EXTINF:-1 tvg-ID="RMCSport4.fr" tvg-name="RMC SPORT 4 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_4_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4457
+#EXTINF:-1 tvg-ID="RMCSport4.fr" tvg-name="RMC SPORT 4 (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1280px-Logo_RMC_Sport_4_2018.svg.png" group-title="BOUQUET RMC SPORT",RMC SPORT 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9144
+#EXTINF:-1 tvg-ID="rmc.sport.live.5.fr" tvg-name="RMC SPORT 5 HD  720p" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive5.gif" group-title="BOUQUET RMC SPORT",RMC SPORT 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6518
+#EXTINF:-1 tvg-ID="rmc.sport.live.5.fr" tvg-name="RMC SPORT 5 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive5.gif" group-title="BOUQUET RMC SPORT",RMC SPORT 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3425
+#EXTINF:-1 tvg-ID="rmc.sport.live.5.fr" tvg-name="RMC SPORT LIVE 5" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive5.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5709
+#EXTINF:-1 tvg-ID="rmc.sport.live.6.fr" tvg-name="RMC SPORT LIVE 6" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive6.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 6
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5708
+#EXTINF:-1 tvg-ID="rmc.sport.live.7.fr" tvg-name="RMC SPORT LIVE 7" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive7.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 7
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5707
+#EXTINF:-1 tvg-ID="rmc.sport.live.8.fr" tvg-name="RMC SPORT LIVE 8" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive8.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 8
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5706
+#EXTINF:-1 tvg-ID="rmc.sport.live.9.fr" tvg-name="RMC SPORT LIVE 9" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive9.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 9
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5705
+#EXTINF:-1 tvg-ID="rmc.sport.live.10.fr" tvg-name="RMC SPORT LIVE 10 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive10.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 10 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6503
+#EXTINF:-1 tvg-ID="rmc.sport.live.11.fr" tvg-name="RMC SPORT LIVE 11 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive11.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 11 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5704
+#EXTINF:-1 tvg-ID="rmc.sport.live.12.fr" tvg-name="RMC SPORT LIVE 12 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive12.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 12 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5703
+#EXTINF:-1 tvg-ID="rmc.sport.live.13.fr" tvg-name="RMC SPORT LIVE 13 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive13.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 13 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/5702
+#EXTINF:-1 tvg-ID="rmc.sport.live.14.fr" tvg-name="RMC SPORT LIVE 14 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/rmcsportlive14.gif" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 14 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6504
+#EXTINF:-1 tvg-ID="rmc.sport.live.15.fr" tvg-name="RMC SPORT LIVE 15 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/20241.jpg" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 15 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6505
+#EXTINF:-1 tvg-ID="rmc.sport.live.16.fr" tvg-name="RMC SPORT LIVE 16 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/20241.jpg" group-title="BOUQUET RMC SPORT",RMC SPORT LIVE 16 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/6506
+#EXTINF:-1 tvg-ID="beINSPORTS1.fr" tvg-name="BEIN SPORTS 1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_1.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORTS 1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2431
+#EXTINF:-1 tvg-ID="beINSPORTS1.fr" tvg-name="BEIN SPORTS 1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_1.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORTS 1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/85
+#EXTINF:-1 tvg-ID="beINSPORTS1.fr" tvg-name="BEIN SPORT 1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_1.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORT 1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3401
+#EXTINF:-1 tvg-ID="beINSPORTS1.fr" tvg-name="BEIN 1 SPORT (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_1.png" group-title="BOUQUET BEIN SPORTS FR",BEIN 1 SPORT (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9184
+#EXTINF:-1 tvg-ID="beINSPORTS2.fr" tvg-name="BEIN SPORTS 2 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_2.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORTS 2 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2432
+#EXTINF:-1 tvg-ID="beINSPORTS2.fr" tvg-name="BEIN SPORTS 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_2.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORTS 2 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2
+#EXTINF:-1 tvg-ID="beINSPORTS2.fr" tvg-name="BEIN SPORT 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_2.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORT 2 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3402
+#EXTINF:-1 tvg-ID="beINSPORTS2.fr" tvg-name="BEIN 2 SPORT (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_2.png" group-title="BOUQUET BEIN SPORTS FR",BEIN 2 SPORT (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9183
+#EXTINF:-1 tvg-ID="beINSPORTS3.fr" tvg-name="BEIN SPORTS 3 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_3.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORTS 3 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2433
+#EXTINF:-1 tvg-ID="beINSPORTS3.fr" tvg-name="BEIN SPORTS 3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_3.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORTS 3 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3011
+#EXTINF:-1 tvg-ID="beINSPORTS3.fr" tvg-name="BEIN SPORT 3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_3.png" group-title="BOUQUET BEIN SPORTS FR",BEIN SPORT 3 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9441
+#EXTINF:-1 tvg-ID="beINSPORTS3.fr" tvg-name="BEIN 3 SPORT (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/1600px-Logo_beIN_SPORTS_3.png" group-title="BOUQUET BEIN SPORTS FR",BEIN 3 SPORT (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9182
+#EXTINF:-1 tvg-ID="beINSPORTSMAX4.fr" tvg-name="BEIN MAX 4 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD4.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 4 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3424
+#EXTINF:-1 tvg-ID="beINSPORTSMAX4.fr" tvg-name="BEIN MAX 4 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD4.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 4 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1209
+#EXTINF:-1 tvg-ID="beINSPORTSMAX5.fr" tvg-name="BEIN MAX 5 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD5.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 5 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3423
+#EXTINF:-1 tvg-ID="beINSPORTSMAX5.fr" tvg-name="BEIN MAX 5 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD5.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 5 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/894
+#EXTINF:-1 tvg-ID="beINSPORTSMAX6.fr" tvg-name="BEIN MAX 6 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD6.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 6 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3422
+#EXTINF:-1 tvg-ID="beINSPORTSMAX6.fr" tvg-name="BEIN MAX 6 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD6.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 6 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/903
+#EXTINF:-1 tvg-ID="beINSPORTSMAX7.fr" tvg-name="BEIN MAX 7 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD7.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 7 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3421
+#EXTINF:-1 tvg-ID="beINSPORTSMAX7.fr" tvg-name="BEIN MAX 7 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD7.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 7 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/902
+#EXTINF:-1 tvg-ID="beINSPORTSMAX8.fr" tvg-name="BEIN MAX 8 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD8.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 8 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3420
+#EXTINF:-1 tvg-ID="beINSPORTSMAX8.fr" tvg-name="BEIN MAX 8 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD8.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 8 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/901
+#EXTINF:-1 tvg-ID="beINSPORTSMAX9.fr" tvg-name="BEIN MAX 9 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD9.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 9 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3419
+#EXTINF:-1 tvg-ID="beINSPORTSMAX9.fr" tvg-name="BEIN MAX 9 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD9.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 9 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2680
+#EXTINF:-1 tvg-ID="beINSPORTSMAX10.fr" tvg-name="BEIN MAX 10 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD10.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 10 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3418
+#EXTINF:-1 tvg-ID="beINSPORTSMAX10.fr" tvg-name="BEIN MAX 10 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/beINSPORTSMAXHD10.png" group-title="BOUQUET BEIN SPORTS FR",BEIN MAX 10 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2770
+#EXTINF:-1 tvg-ID="Ligue1Plus.fr" tvg-name="Ligue1+ 1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3324
+#EXTINF:-1 tvg-ID="Ligue1Plus2.fr" tvg-name="Ligue1+ 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 2 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9154
+#EXTINF:-1 tvg-ID="Ligue1Plus3.fr" tvg-name="Ligue1+ 3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 3 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042306
+#EXTINF:-1 tvg-ID="Ligue1Plus4.fr" tvg-name="Ligue1+ 4 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 4 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042307
+#EXTINF:-1 tvg-ID="Ligue1Plus5.fr" tvg-name="Ligue1+ 5 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 5 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042308
+#EXTINF:-1 tvg-ID="Ligue1Plus6.fr" tvg-name="Ligue1+ 6 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 6 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042309
+#EXTINF:-1 tvg-ID="Ligue1Plus7.fr" tvg-name="Ligue1+ 7 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 7 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042310
+#EXTINF:-1 tvg-ID="Ligue1Plus8.fr" tvg-name="Ligue1+ 8 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 8 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042311
+#EXTINF:-1 tvg-ID="Ligue1Plus9.fr" tvg-name="Ligue1+ 9 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 9 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042312
+#EXTINF:-1 tvg-ID="Ligue1Plus10.fr" tvg-name="Ligue1+ 10 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",Ligue1+ 10 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665042313
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665018219
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 2 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 2 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028134
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 3 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 3 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028133
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 4 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 4 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028132
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 5 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 5 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028131
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 6 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 6 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028130
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 7 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 7 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028129
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 8 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Le-logo-de-la-chaine-Ligue-1-2109840.jpg" group-title=" LIGUE 1 +",DAZN Event 8 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028128
+#EXTINF:-1 tvg-ID="" tvg-name="DAZN Event 9 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/image%2F0548419%2F20210731%2Fob_0ef772_amazon-prime-video.png" group-title=" LIGUE 1 +",DAZN Event 9 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665028391
+#EXTINF:-1 tvg-ID="CanalPlusLive1.fr" tvg-name="CANAL+ LIVE 1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665037068
+#EXTINF:-1 tvg-ID="CanalPlusLive2.fr" tvg-name="CANAL+ LIVE 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 2 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665037069
+#EXTINF:-1 tvg-ID="CanalPlusLive3.fr" tvg-name=",CANAL+ LIVE 3 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",,CANAL+ LIVE 3 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665037070
+#EXTINF:-1 tvg-ID="CanalPlusLive4.fr" tvg-name="CANAL+ LIVE 4 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 4 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665037071
+#EXTINF:-1 tvg-ID="CanalPlusLive5.fr" tvg-name="CANAL+ LIVE 5 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 5 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665037072
+#EXTINF:-1 tvg-ID="CanalPlusLive6.fr" tvg-name="CANAL+ LIVE 6 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 6 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/665037073
+#EXTINF:-1 tvg-ID="CanalPlusLive7.fr" tvg-name="CANAL+ LIVE 7 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 7 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3320
+#EXTINF:-1 tvg-ID="CanalPlusLive8.fr" tvg-name="CANAL+ LIVE 8 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 8 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3321
+#EXTINF:-1 tvg-ID="CanalPlusLive9.fr" tvg-name="CANAL+ LIVE 9 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 9 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3322
+#EXTINF:-1 tvg-ID="CanalPlusLive10.fr" tvg-name="CANAL+ LIVE 10 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/langfr-640px-Canal+_Live.svg.png" group-title="CANAL+LIVE",CANAL+ LIVE 10 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3323
+#EXTINF:-1 tvg-ID="ABMoteurs.fr" tvg-name="AB MOTEURS FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-abmoteurs-2013.jpg" group-title="BOUQUET SPORT",AB MOTEURS FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3413
+#EXTINF:-1 tvg-ID="ABMoteurs.fr" tvg-name="AB MOTEURS HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/logo-abmoteurs-2013.jpg" group-title="BOUQUET SPORT",AB MOTEURS HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/957
+#EXTINF:-1 tvg-ID="OLTV.fr" tvg-name="OL TV FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/oltv.jpg" group-title="BOUQUET SPORT",OL TV FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3083
+#EXTINF:-1 tvg-ID="OLTV.fr" tvg-name="OL TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/oltv.jpg" group-title="BOUQUET SPORT",OL TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/948
+#EXTINF:-1 tvg-ID="extreme.sport.fr" tvg-name="EXTREME SPORT FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EXTREME_SPORT.png" group-title="BOUQUET SPORT",EXTREME SPORT FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9263
+#EXTINF:-1 tvg-ID="extreme.sport.fr" tvg-name="EXTREME SPORT HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EXTREME_SPORT.png" group-title="BOUQUET SPORT",EXTREME SPORT HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2924
+#EXTINF:-1 tvg-ID="motorsport.fr" tvg-name="MOTORSPORT TV HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/MOTORSPORT.png" group-title="BOUQUET SPORT",MOTORSPORT TV HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3018
+#EXTINF:-1 tvg-ID="Eurosport1.fr" tvg-name="EUROSPORT 1 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EUROSPORT1.png" group-title="BOUQUET SPORT",EUROSPORT 1 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2444
+#EXTINF:-1 tvg-ID="Eurosport1.fr" tvg-name="EUROSPORT 1 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EUROSPORT1.png" group-title="BOUQUET SPORT",EUROSPORT 1 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4351
+#EXTINF:-1 tvg-ID="Eurosport1.fr" tvg-name="EUROSPORT 1" tvg-logo="http://www.thejekylls.fr/iptv/logos/EUROSPORT1.png" group-title="BOUQUET SPORT",EUROSPORT 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/59
+#EXTINF:-1 tvg-ID="Eurosport2.fr" tvg-name="EUROSPORT 2 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EUROSPORT2.png" group-title="BOUQUET SPORT",EUROSPORT 2 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2445
+#EXTINF:-1 tvg-ID="Eurosport2.fr" tvg-name="EUROSPORT 2 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/EUROSPORT2.png" group-title="BOUQUET SPORT",EUROSPORT 2 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/4352
+#EXTINF:-1 tvg-ID="Eurosport2.fr" tvg-name="EUROSPORT 2" tvg-logo="http://www.thejekylls.fr/iptv/logos/EUROSPORT2.png" group-title="BOUQUET SPORT",EUROSPORT 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/949
+#EXTINF:-1 tvg-ID="CanalPlusFoot.fr" tvg-name="FOOT+ 24/24 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/FOOT+.png" group-title="BOUQUET SPORT",FOOT+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1650
+#EXTINF:-1 tvg-ID="CanalPlusFoot.fr" tvg-name="FOOT+ 24/24" tvg-logo="http://www.thejekylls.fr/iptv/logos/FOOT+.png" group-title="BOUQUET SPORT",FOOT+
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/58
+#EXTINF:-1 tvg-ID="LEquipe21.fr" tvg-name="L'EQUIPE 21 FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/equip21.jpg" group-title="BOUQUET SPORT",L'EQUIPE 21 FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3355
+#EXTINF:-1 tvg-ID="LEquipe21.fr" tvg-name="L'EQUIPE 21 HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/equip21.jpg" group-title="BOUQUET SPORT",L'EQUIPE 21 HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/893
+#EXTINF:-1 tvg-ID="LEquipe21.fr" tvg-name="L'EQUIPE (H.265)" tvg-logo="http://www.thejekylls.fr/iptv/logos/equip21.jpg" group-title="BOUQUET SPORT",L'EQUIPE (H.265)
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/9191
+#EXTINF:-1 tvg-ID="golf.fr" tvg-name="GOLF CHANNEL FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Logo_Golf_Channel_2014.png" group-title="BOUQUET SPORT",GOLF CHANNEL FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3302
+#EXTINF:-1 tvg-ID="golf.fr" tvg-name="GOLF CHANNEL HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Logo_Golf_Channel_2014.png" group-title="BOUQUET SPORT",GOLF CHANNEL HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3570
+#EXTINF:-1 tvg-ID="GolfPlus.fr" tvg-name="GOLF+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/GOLF+.png" group-title="BOUQUET SPORT",GOLF+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3283
+#EXTINF:-1 tvg-ID="GolfPlus.fr" tvg-name="GOLF+ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/GOLF+.png" group-title="BOUQUET SPORT",GOLF+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2231
+#EXTINF:-1 tvg-ID="InfosportPlus.fr" tvg-name="INFOSPORT+ FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/infosport.png" group-title="BOUQUET SPORT",INFOSPORT+ FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/100
+#EXTINF:-1 tvg-ID="InfosportPlus.fr" tvg-name="INFOSPORT+ HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/infosport.png" group-title="BOUQUET SPORT",INFOSPORT+ HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3020
+#EXTINF:-1 tvg-ID="BFMSport" tvg-name="RMC NEWS SPORT FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_SPORT_news.png" group-title="BOUQUET SPORT",RMC NEWS SPORT FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3331
+#EXTINF:-1 tvg-ID="BFMSport" tvg-name="RMC NEWS SPORT HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/RMC_SPORT_news.png" group-title="BOUQUET SPORT",RMC NEWS SPORT HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2399
+#EXTINF:-1 tvg-ID="Equidia.fr" tvg-name="EQUIDIA LIVE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Equidia_Live_2011.png" group-title="BOUQUET SPORT",EQUIDIA LIVE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3417
+#EXTINF:-1 tvg-ID="Equidia.fr" tvg-name="EQUIDIA LIVE" tvg-logo="http://www.thejekylls.fr/iptv/logos/Equidia_Live_2011.png" group-title="BOUQUET SPORT",EQUIDIA LIVE
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1441
+#EXTINF:-1 tvg-ID="Equidia.fr" tvg-name="EQUIDIA LIFE FHD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Equidia-Life-702x336.jpg" group-title="BOUQUET SPORT",EQUIDIA LIFE FHD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3416
+#EXTINF:-1 tvg-ID="Equidia.fr" tvg-name="EQUIDIA LIFE HD" tvg-logo="http://www.thejekylls.fr/iptv/logos/Equidia-Life-702x336.jpg" group-title="BOUQUET SPORT",EQUIDIA LIFE HD
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2434
+#EXTINF:-1 tvg-ID="kombat.sport.fr" tvg-name="KOMBAT SPORT" tvg-logo="http://www.thejekylls.fr/iptv/logos/Logo_Kombat_Sport.png" group-title="BOUQUET SPORT",KOMBAT SPORT
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2346
+#EXTINF:-1 tvg-ID="" tvg-name="ORANGE CINE 1" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",ORANGE CINE 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3605
+#EXTINF:-1 tvg-ID="" tvg-name="ORANGE CINE 2" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",ORANGE CINE 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3604
+#EXTINF:-1 tvg-ID="" tvg-name="ORANGE CINE 3" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",ORANGE CINE 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3603
+#EXTINF:-1 tvg-ID="" tvg-name="ORANGE CINE 4" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",ORANGE CINE 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3602
+#EXTINF:-1 tvg-ID="" tvg-name="ORANGE CINE 5" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",ORANGE CINE 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3601
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 1" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3600
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 2" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3599
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 3" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3598
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 4" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3597
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 6" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 6
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3627
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 7" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 7
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3628
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 8" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 8
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3629
+#EXTINF:-1 tvg-ID="" tvg-name="OCS GO CINE 5" tvg-logo="http://www.thejekylls.fr/iptv/logos/OCS_Go_RVB.png" group-title="FILMS OCS",OCS GO CINE 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3596
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 1" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2351
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 2" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2352
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 3" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2353
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 4" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2354
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 5" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2355
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 6" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 6
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/2356
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 7" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 7
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3345
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 8" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 8
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3346
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 9" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 9
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3347
+#EXTINF:-1 tvg-ID="" tvg-name="CANAL PLAY 10" tvg-logo="http://www.thejekylls.fr/iptv/logos/canalplayinfinity-300x300.png" group-title="CANALPLAY",CANAL PLAY 10
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/3348
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 1" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 1
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/49
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 2" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 2
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/48
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 3" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 3
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/47
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 4" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 4
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/46
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 5" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 5
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/45
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 6" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 6
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1817
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 7" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 7
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/962
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 8" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 8
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1591
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 9" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 9
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/1590
+#EXTINF:-1 tvg-ID="" tvg-name="A LA CARTE 10" tvg-logo="http://www.thejekylls.fr/iptv/logos/a_la_carte.png" group-title="A LA CARTE",A LA CARTE 10
+http://31.43.191.210/Abo_balou_63251/Vr5BcyzsbxQB/960
